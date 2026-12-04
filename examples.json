@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ego_cut_carrot",
+    "checkpoint": "MoP ADL",
+    "modality": "egocentric",
+    "prompt": "What is the person cutting on the wooden board?",
+    "response": "The person is cutting a carrot on the wooden board.",
+    "source": "https://github.com/dominickrei/VisCoP/blob/114c908fb3d7b599690b1ef63acc030ee3a5e5b7/assets/ego_cut_carrot.mp4"
+  },
+  {
+    "id": "duet-audio",
+    "checkpoint": "MoP Music",
+    "modality": "audio",
+    "prompt": "How many different instruments are sounding? Answer with a single word.",
+    "response": "two",
+    "source": "https://commons.wikimedia.org/wiki/File:Music_Malaysia_-_Menghitung_Hari_Violin_and_Piano_Duet.webm",
+    "start_seconds": 22,
+    "duration_seconds": 9
+  },
+  {
+    "id": "depth_throw_away",
+    "checkpoint": "MoP ADL",
+    "modality": "depth",
+    "prompt": "In which direction does the person walk across the room?",
+    "response": "The person walks from the left side of the frame to the right.",
+    "source": "https://github.com/dominickrei/VisCoP/blob/114c908fb3d7b599690b1ef63acc030ee3a5e5b7/assets/depth_throw_away.mp4"
+  },
+  {
+    "id": "exo_cutcucumber",
+    "checkpoint": "MoP ADL",
+    "modality": "exocentric",
+    "prompt": "What color is the cutting board?",
+    "response": "The cutting board is green.",
+    "source": "https://github.com/dominickrei/VisCoP/blob/114c908fb3d7b599690b1ef63acc030ee3a5e5b7/assets/exo_cutcucumber.mp4"
+  },
+  {
+    "id": "guitar",
+    "checkpoint": "MoP Music",
+    "modality": "video",
+    "prompt": "Which instrument is visible? Answer with a single word.",
+    "response": "guitar",
+    "source": "https://commons.wikimedia.org/wiki/File:FAST_GUITAR_SOLO.webm",
+    "start_seconds": 2,
+    "duration_seconds": 9
+  },
+  {
+    "id": "depth_wash_hands",
+    "checkpoint": "MoP ADL",
+    "modality": "depth",
+    "prompt": "What does the person walk toward?",
+    "response": "The person walks toward the sink area.",
+    "source": "https://github.com/dominickrei/VisCoP/blob/114c908fb3d7b599690b1ef63acc030ee3a5e5b7/assets/depth_wash_hands.mp4"
+  },
+  {
+    "id": "piano",
+    "checkpoint": "MoP Music",
+    "modality": "video",
+    "prompt": "Which instrument is visible? Answer with a single word.",
+    "response": "piano",
+    "source": "https://commons.wikimedia.org/wiki/File:Brian_Silas_playing_piano_during_a_concert_in_Bhopal_01.webm",
+    "start_seconds": 4,
+    "duration_seconds": 9
+  },
+  {
+    "id": "exo_pour_water",
+    "checkpoint": "MoP ADL",
+    "modality": "exocentric",
+    "prompt": "Where is the sink in relation to the man?",
+    "response": "The sink is on the left side of the man.",
+    "source": "https://github.com/dominickrei/VisCoP/blob/114c908fb3d7b599690b1ef63acc030ee3a5e5b7/assets/exo_pour_water.mp4"
+  },
+  {
+    "id": "violin-audio",
+    "checkpoint": "MoP Music",
+    "modality": "audio",
+    "prompt": "Which instrument do you hear? Answer with a single word.",
+    "response": "violin",
+    "source": "https://commons.wikimedia.org/wiki/File:Bach_-_Partita_for_Violin_No._3_in_E_major,_BWV_1006_-_Prelude_(Menuhin).webm",
+    "start_seconds": 35,
+    "duration_seconds": 9
+  },
+  {
+    "id": "violin",
+    "checkpoint": "MoP Music",
+    "modality": "video",
+    "prompt": "How many people are playing instruments in the video? Answer with a single word.",
+    "response": "one",
+    "source": "https://commons.wikimedia.org/wiki/File:Bach_-_Partita_for_Violin_No._3_in_E_major,_BWV_1006_-_Prelude_(Menuhin).webm",
+    "start_seconds": 35,
+    "duration_seconds": 9
+  }
+]

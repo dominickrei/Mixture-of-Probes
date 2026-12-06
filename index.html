@@ -7,98 +7,200 @@
   <meta name="description" content="Explore how Mixture of Probes learns from privileged modalities at training time. Watch real checkpoint predictions from everyday activities and musical performances.">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
   <link rel="stylesheet" href="style.css">
+  <script src="static/js/fontawesome.all.min.js" defer></script>
+  <script src="static/js/bulma-carousel.min.js" defer></script>
   <script src="page.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#examples">Skip to examples</a>
-<main id="top">
-<header class="paper-header wrap">
-  <h1><span>Mixture of Probes:</span> Learning with Privileged Modalities in Multimodal LLMs Through Probing</h1>
-  <p class="authors">Dominick&nbsp;Reilly<sup>1,2</sup>, Qiyu&nbsp;Wu<sup>1</sup>, Hiromi&nbsp;Wakaki<sup>1</sup>, Srijan&nbsp;Das<sup>2</sup>, Yuki&nbsp;Mitsufuji<sup>1</sup></p>
-  <p class="affils"><span><sup>1</sup> Sony Group Corporation</span> <span><sup>2</sup> University of North Carolina at Charlotte</span></p>
-  <p class="venue">NeurIPS 2026</p>
-  <nav class="resources" aria-label="Paper and research resources">
-    <a href="https://arxiv.org/pdf/2607.08839">Paper</a>
-    <button type="button" disabled>Code <small>Coming soon</small></button>
-    <a href="#datasets">Dataset</a>
-    <button type="button" disabled>Models <small>Coming soon</small></button>
-  </nav>
-</header>
-<figure class="teaser wrap">
-  <a href="assets/overview.webp" aria-label="Open the full-size overview figure"><img src="assets/overview.webp" alt="Accuracy across five single-input settings, alongside a diagram showing shared and modality-specific probes feeding the language model."></a>
-  <figcaption>MoP learns from multiple modalities during training. At inference it answers questions from a single camera view, depth recording, or audio stream.</figcaption>
-</figure>
-<section class="wrap abstract" id="abstract">
-  <h2>Abstract</h2>
-  <p>Training recordings often contain information that a deployed model will never see. A kitchen activity can be recorded from two cameras and a depth sensor, while a model answering a question may have access to just one view. Mixture of Probes (MoP) learns from these additional modalities through two sets of probes that read intermediate layers of a shared encoder. One set learns signals specific to the input modality, and the other learns structure shared across modalities. Our cross-modal training procedure, MoP-X, encourages the two sets to capture complementary information. Across eight tasks in daily activities and music understanding, MoP improves accuracy in all five single-modality inference settings compared with unimodal and naive multimodal training.</p>
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+  <div class="more-works-container">
+    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
+      <i class="fas fa-flask"></i>
+      More Works
+      <i class="fas fa-chevron-down dropdown-arrow"></i>
+    </button>
+    <div class="more-works-dropdown" id="moreWorksDropdown">
+      <div class="dropdown-header">
+        <h4>More Works from Our Lab</h4>
+        <button class="close-btn" aria-label="Close related works" onclick="toggleMoreWorks()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="works-list">
+        <a href="https://github.com/dominickrei/VisCoP" class="work-item">
+          <div class="work-info"><h5>VisCoP</h5><p>Visual Probing for Video Domain Adaptation of Vision Language Models</p><span class="work-venue">ECCV 2026</span></div>
+          <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+  <main id="main-content">
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">Mixture of Probes: Learning with Privileged Modalities in Multimodal LLMs Through Probing</h1>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><a href="https://dominickrei.github.io/">Dominick Reilly</a><sup>1,2</sup>,</span>
+              <span class="author-block"><a href="https://qiyuw.github.io/">Qiyu Wu</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://www.researchgate.net/scientific-contributions/Hiromi-Wakaki-2234074433">Hiromi Wakaki</a><sup>1</sup>,</span>
+              <span class="author-block"><a href="https://srijandas07.github.io/">Srijan Das</a><sup>2</sup>,</span>
+              <span class="author-block"><a href="https://www.yukimitsufuji.com/">Yuki Mitsufuji</a><sup>1</sup></span>
+            </div>
+            <div class="is-size-5 publication-authors">
+              <span class="author-block"><sup>1</sup>Sony Group Corporation</span>
+              <span class="author-block"><sup>2</sup>University of North Carolina at Charlotte</span><br>
+              <span class="author-block">NeurIPS 2026</span>
+            </div>
+            <div class="column has-text-centered">
+                    <div class="publication-links">
+              <span class="link-block"><a href="https://arxiv.org/pdf/2607.08839" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-file-pdf"></i></span><span>Paper</span></a></span>
+              <span class="link-block"><button type="button" disabled class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fab fa-github"></i></span><span>Code (coming soon)</span></button></span>
+              <span class="link-block"><a href="#datasets" class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-database"></i></span><span>Dataset</span></a></span>
+              <span class="link-block"><button type="button" disabled class="external-link button is-normal is-rounded is-dark"><span class="icon"><i class="fas fa-cubes"></i></span><span>Models (coming soon)</span></button></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="method wrap" id="method">
- <div class="section-head"><h2>How MoP works</h2><p>A kitchen task can be recorded from two cameras and a depth sensor. What can those extra views teach a model that will only see one of them at test time?</p></div>
- <figure class="diagram"><a href="assets/architecture.webp" aria-label="Open the full-size model architecture diagram"><img src="assets/architecture.webp" alt="A shared encoder updates general and modality-specific probes at each layer. The connector passes the probe representations to the language model." loading="lazy"></a><figcaption>Model architecture and cross-modal training, from Figure 2 of the paper.</figcaption></figure>
- <div class="method-text"><div><h3>Two sets of probes</h3><p>Each input activates a set of probes specific to its modality and a second set shared by all modalities. Both sets read the encoder at successive layers. A connector passes the resulting representations to the language model.</p></div><div><h3>Learning across modalities</h3><p>MoP-X mixes examples from different modalities in each training batch. A disentanglement loss encourages the probes to capture distinct signals. At inference, the model answers using the one stream available.</p></div></div>
+
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <a href="assets/overview.webp" aria-label="Open the full-size overview figure"><img src="assets/overview.webp" alt="Accuracy across five single-input settings, alongside a diagram showing shared and modality-specific probes feeding the language model."></a>
+      <h2 class="subtitle has-text-centered">MoP learns from multiple modalities during training. At inference it answers questions from a single camera view, depth recording, or audio stream.</h2>
+    </div>
+  </div>
 </section>
-<section class="examples wrap" id="examples">
- <div class="section-head"><h2>Model outputs</h2><p>What can MoP tell from just one input? Play a clip to see what the model was asked and how it answered. These are selected examples from the two checkpoints.</p></div>
- <div class="filters" aria-label="Filter model outputs" hidden>
-   <button type="button" data-filter="all" aria-pressed="true">All examples</button>
-   <button type="button" data-filter="adl" aria-pressed="false">Daily activities</button>
-   <button type="button" data-filter="music" aria-pressed="false">Music</button>
- </div>
- <div class="gallery">
-   <article class="card" data-domain="adl" id="example-ego_cut_carrot">
-    <video controls playsinline preload="none" poster="assets/ego_cut_carrot.jpg" aria-label="What is the person cutting on the wooden board? MoP received Egocentric RGB."><source src="assets/ego_cut_carrot.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Egocentric RGB</p><h3>What is the person cutting on the wooden board?</h3><p class="answer"><strong>MoP</strong> The person is cutting a carrot on the wooden board.</p><a class="save" download href="assets/ego_cut_carrot-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="music" id="example-duet-audio">
-    <video controls playsinline preload="none" poster="assets/duet-audio.jpg" aria-label="How many different instruments are sounding? The display visualizes the sound. MoP received audio only."><source src="assets/duet-audio.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Audio only</p><h3>How many different instruments are sounding?</h3><p class="answer"><strong>MoP</strong> two</p><a class="save" download href="assets/duet-audio-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="adl" id="example-depth_throw_away">
-    <video controls playsinline preload="none" poster="assets/depth_throw_away.jpg" aria-label="In which direction does the person walk across the room? MoP received Depth."><source src="assets/depth_throw_away.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Depth</p><h3>In which direction does the person walk across the room?</h3><p class="answer"><strong>MoP</strong> The person walks from the left side of the frame to the right.</p><a class="save" download href="assets/depth_throw_away-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="adl" id="example-exo_cutcucumber">
-    <video controls playsinline preload="none" poster="assets/exo_cutcucumber.jpg" aria-label="What color is the cutting board? MoP received Exocentric RGB."><source src="assets/exo_cutcucumber.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Exocentric RGB</p><h3>What color is the cutting board?</h3><p class="answer"><strong>MoP</strong> The cutting board is green.</p><a class="save" download href="assets/exo_cutcucumber-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="music" id="example-guitar">
-    <video controls playsinline preload="none" poster="assets/guitar.jpg" aria-label="Which instrument is visible? MoP received silent video."><source src="assets/guitar.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Silent video</p><h3>Which instrument is visible?</h3><p class="answer"><strong>MoP</strong> guitar</p><a class="save" download href="assets/guitar-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="adl" id="example-depth_wash_hands">
-    <video controls playsinline preload="none" poster="assets/depth_wash_hands.jpg" aria-label="What does the person walk toward? MoP received Depth."><source src="assets/depth_wash_hands.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Depth</p><h3>What does the person walk toward?</h3><p class="answer"><strong>MoP</strong> The person walks toward the sink area.</p><a class="save" download href="assets/depth_wash_hands-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="music" id="example-piano">
-    <video controls playsinline preload="none" poster="assets/piano.jpg" aria-label="Which instrument is visible? MoP received silent video."><source src="assets/piano.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Silent video</p><h3>Which instrument is visible?</h3><p class="answer"><strong>MoP</strong> piano</p><a class="save" download href="assets/piano-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="adl" id="example-exo_pour_water">
-    <video controls playsinline preload="none" poster="assets/exo_pour_water.jpg" aria-label="Where is the sink in relation to the man? MoP received Exocentric RGB."><source src="assets/exo_pour_water.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Exocentric RGB</p><h3>Where is the sink in relation to the man?</h3><p class="answer"><strong>MoP</strong> The sink is on the left side of the man.</p><a class="save" download href="assets/exo_pour_water-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="music" id="example-violin-audio">
-    <video controls playsinline preload="none" poster="assets/violin-audio.jpg" aria-label="Which instrument do you hear? The display visualizes the sound. MoP received audio only."><source src="assets/violin-audio.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Audio only</p><h3>Which instrument do you hear?</h3><p class="answer"><strong>MoP</strong> violin</p><a class="save" download href="assets/violin-audio-response.mp4">Download with response ↓</a></div>
-  </article>
-  <article class="card" data-domain="music" id="example-violin">
-    <video controls playsinline preload="none" poster="assets/violin.jpg" aria-label="How many people are playing instruments in the video? MoP received silent video."><source src="assets/violin.mp4" type="video/mp4"></video>
-    <div class="card-body"><p class="modality">Silent video</p><h3>How many people are playing instruments in the video?</h3><p class="answer"><strong>MoP</strong> one</p><a class="save" download href="assets/violin-response.mp4">Download with response ↓</a></div>
-  </article>
- </div>
+<section class="section hero is-light" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>Training recordings often contain information that a deployed model will never see. A kitchen activity can be recorded from two cameras and a depth sensor, while a model answering a question may have access to just one view. Mixture of Probes (MoP) learns from these additional modalities through two sets of probes that read intermediate layers of a shared encoder. One set learns signals specific to the input modality, and the other learns structure shared across modalities. Our cross-modal training procedure, MoP-X, encourages the two sets to capture complementary information. Across eight tasks in daily activities and music understanding, MoP improves accuracy in all five single-modality inference settings compared with unimodal and naive multimodal training.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="results wrap" id="results">
- <div class="section-head"><h2>Benchmark results</h2><p>Each column reports average task accuracy (%) with one input at inference. The ADL benchmark averages four tasks per view. MUSIC-AVQA averages two tasks per input.</p></div>
- <div class="table-scroll"><table><caption>Single-modality inference on Ego-in-Exo Perception and MUSIC-AVQA</caption><thead><tr><th rowspan="2" scope="col">Model</th><th colspan="3" scope="colgroup">Ego-in-Exo Perception</th><th colspan="2" scope="colgroup">MUSIC-AVQA</th></tr><tr><th scope="col">Ego RGB</th><th scope="col">Exo RGB</th><th scope="col">Depth</th><th scope="col">Audio</th><th scope="col">Video</th></tr></thead><tbody><tr><th scope="row">Unimodal MLLM</th><td>74.57</td><td>65.68</td><td>57.06</td><td>46.75</td><td>69.31</td></tr><tr><th scope="row">Naive MLLM</th><td>72.96</td><td>67.04</td><td>54.37</td><td>53.44</td><td>73.87</td></tr><tr class="ours"><th scope="row">Mixture of Probes</th><td>79.46</td><td>74.18</td><td>66.21</td><td>57.21</td><td>77.58</td></tr></tbody></table></div>
- <p class="note">The paper reports the full baseline comparison and per-task breakdowns. <a href="https://arxiv.org/pdf/2607.08839">Read the results ↗</a></p>
+<section class="section hero" id="method">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">How MoP works</h2>
+        <div class="content has-text-justified">
+          <p>A kitchen task can be recorded from two cameras and a depth sensor. What can those extra views teach a model that will only see one of them at test time?</p><figure class="diagram"><a href="assets/architecture.webp" aria-label="Open the full-size model architecture diagram"><img src="assets/architecture.webp" alt="A shared encoder updates general and modality-specific probes at each layer. The connector passes the probe representations to the language model." loading="lazy"></a><figcaption>Model architecture and cross-modal training, from Figure 2 of the paper.</figcaption></figure><h3>Two sets of probes</h3><p>Each input activates a set of probes specific to its modality and a second set shared by all modalities. Both sets read the encoder at successive layers. A connector passes the resulting representations to the language model.</p><h3>Learning across modalities</h3><p>MoP-X mixes examples from different modalities in each training batch. A disentanglement loss encourages the probes to capture distinct signals. At inference, the model answers using the one stream available.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="wrap data-section" id="datasets">
-  <h2>Datasets</h2>
-  <p><a href="https://huggingface.co/datasets/dreilly/Ego-in-Exo-Perception">Ego-in-Exo Perception</a> provides RGB clips and questions for daily-activity evaluation. The MoP ADL training and evaluation packages are in preparation.</p>
+<section class="hero is-small is-light" id="examples">
+  <div class="hero-body"><div class="container is-max-desktop">
+    <h2 class="title is-3 has-text-centered">Model outputs</h2>
+    <p class="has-text-centered">Selected answers from the daily-activity and music checkpoints. Use the arrows to browse each set.</p>
+<h3 class="title is-4">Daily activities</h3>
+<div class="carousel results-carousel" aria-label="Daily activities examples">
+<article class="item" id="example-ego_cut_carrot">
+        <video controls playsinline preload="none" poster="assets/ego_cut_carrot.jpg" aria-label="What is the person cutting on the wooden board? MoP received Egocentric RGB."><source src="assets/ego_cut_carrot.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Egocentric RGB</p><p><strong>What is the person cutting on the wooden board?</strong></p><p class="answer">MoP: The person is cutting a carrot on the wooden board.</p>
+        <a download href="assets/ego_cut_carrot-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-depth_throw_away">
+        <video controls playsinline preload="none" poster="assets/depth_throw_away.jpg" aria-label="In which direction does the person walk across the room? MoP received Depth."><source src="assets/depth_throw_away.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Depth</p><p><strong>In which direction does the person walk across the room?</strong></p><p class="answer">MoP: The person walks from the left side of the frame to the right.</p>
+        <a download href="assets/depth_throw_away-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-exo_cutcucumber">
+        <video controls playsinline preload="none" poster="assets/exo_cutcucumber.jpg" aria-label="What color is the cutting board? MoP received Exocentric RGB."><source src="assets/exo_cutcucumber.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Exocentric RGB</p><p><strong>What color is the cutting board?</strong></p><p class="answer">MoP: The cutting board is green.</p>
+        <a download href="assets/exo_cutcucumber-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-depth_wash_hands">
+        <video controls playsinline preload="none" poster="assets/depth_wash_hands.jpg" aria-label="What does the person walk toward? MoP received Depth."><source src="assets/depth_wash_hands.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Depth</p><p><strong>What does the person walk toward?</strong></p><p class="answer">MoP: The person walks toward the sink area.</p>
+        <a download href="assets/depth_wash_hands-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-exo_pour_water">
+        <video controls playsinline preload="none" poster="assets/exo_pour_water.jpg" aria-label="Where is the sink in relation to the man? MoP received Exocentric RGB."><source src="assets/exo_pour_water.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Exocentric RGB</p><p><strong>Where is the sink in relation to the man?</strong></p><p class="answer">MoP: The sink is on the left side of the man.</p>
+        <a download href="assets/exo_pour_water-response.mp4">Download with response</a></div>
+      </article>
+</div>
+<h3 class="title is-4">Music understanding</h3>
+<div class="carousel results-carousel" aria-label="Music understanding examples">
+<article class="item" id="example-duet-audio">
+        <video controls playsinline preload="none" poster="assets/duet-audio.jpg" aria-label="How many different instruments are sounding? The display visualizes the sound. MoP received audio only."><source src="assets/duet-audio.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Audio only</p><p><strong>How many different instruments are sounding?</strong></p><p class="answer">MoP: two</p>
+        <a download href="assets/duet-audio-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-guitar">
+        <video controls playsinline preload="none" poster="assets/guitar.jpg" aria-label="Which instrument is visible? MoP received silent video."><source src="assets/guitar.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Silent video</p><p><strong>Which instrument is visible?</strong></p><p class="answer">MoP: guitar</p>
+        <a download href="assets/guitar-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-piano">
+        <video controls playsinline preload="none" poster="assets/piano.jpg" aria-label="Which instrument is visible? MoP received silent video."><source src="assets/piano.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Silent video</p><p><strong>Which instrument is visible?</strong></p><p class="answer">MoP: piano</p>
+        <a download href="assets/piano-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-violin-audio">
+        <video controls playsinline preload="none" poster="assets/violin-audio.jpg" aria-label="Which instrument do you hear? The display visualizes the sound. MoP received audio only."><source src="assets/violin-audio.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Audio only</p><p><strong>Which instrument do you hear?</strong></p><p class="answer">MoP: violin</p>
+        <a download href="assets/violin-audio-response.mp4">Download with response</a></div>
+      </article>
+<article class="item" id="example-violin">
+        <video controls playsinline preload="none" poster="assets/violin.jpg" aria-label="How many people are playing instruments in the video? MoP received silent video."><source src="assets/violin.mp4" type="video/mp4"></video>
+        <div class="subtitle has-text-centered"><p>Silent video</p><p><strong>How many people are playing instruments in the video?</strong></p><p class="answer">MoP: one</p>
+        <a download href="assets/violin-response.mp4">Download with response</a></div>
+      </article>
+</div>
+</div></div></section><section class="section hero" id="results">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Benchmark results</h2>
+        <div class="content has-text-justified">
+          <p>Each column reports average task accuracy (%) with one input at inference. The ADL benchmark averages four tasks per view. MUSIC-AVQA averages two tasks per input.</p><div class="table-container"><table class="table is-fullwidth is-striped"><caption>Single-modality inference on Ego-in-Exo Perception and MUSIC-AVQA</caption><thead><tr><th rowspan="2" scope="col">Model</th><th colspan="3" scope="colgroup">Ego-in-Exo Perception</th><th colspan="2" scope="colgroup">MUSIC-AVQA</th></tr><tr><th scope="col">Ego RGB</th><th scope="col">Exo RGB</th><th scope="col">Depth</th><th scope="col">Audio</th><th scope="col">Video</th></tr></thead><tbody><tr><th scope="row">Unimodal MLLM</th><td>74.57</td><td>65.68</td><td>57.06</td><td>46.75</td><td>69.31</td></tr><tr><th scope="row">Naive MLLM</th><td>72.96</td><td>67.04</td><td>54.37</td><td>53.44</td><td>73.87</td></tr><tr class="ours"><th scope="row">Mixture of Probes</th><td>79.46</td><td>74.18</td><td>66.21</td><td>57.21</td><td>77.58</td></tr></tbody></table></div><p class="note">The paper reports the full baseline comparison and per-task breakdowns. <a href="https://arxiv.org/pdf/2607.08839">Read the results ↗</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section hero is-light" id="datasets">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Datasets</h2>
+        <div class="content has-text-justified">
+          <p><a href="https://huggingface.co/datasets/dreilly/Ego-in-Exo-Perception">Ego-in-Exo Perception</a> provides RGB clips and questions for daily-activity evaluation. The MoP ADL training and evaluation packages are in preparation.</p>
   <p><a href="https://github.com/GeWu-Lab/MUSIC-AVQA">MUSIC-AVQA</a> provides the official music benchmark and access instructions for its videos and annotations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
-<section class="wrap cite" id="citation"><div class="cite-head"><h2>Citation</h2><button class="button copy" type="button" hidden>Copy BibTeX</button><span role="status" class="sr" id="copied"></span></div><pre><code id="bib">@inproceedings{reilly2026mixture,
+<section class="section" id="citation">
+    <div class="container is-max-desktop content">
+      <div class="bibtex-header">
+        <h2 class="title">BibTeX</h2>
+        <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+          <i class="fas fa-copy"></i>
+          <span class="copy-text">Copy</span>
+        </button>
+      </div>
+      <pre id="bibtex-code"><code>@inproceedings{reilly2026mixture,
   title = {Mixture of Probes: Learning with Privileged Modalities
            in Multimodal LLMs Through Probing},
   author = {Reilly, Dominick and Wu, Qiyu and Wakaki, Hiromi
@@ -106,8 +208,27 @@
   booktitle = {Advances in Neural Information Processing Systems},
   year = {2026},
   url = {https://arxiv.org/abs/2607.08839}
-}</code></pre></section>
+}</code></pre>
+    </div>
+</section>
 </main>
-<footer class="wrap"><span>Mixture of Probes · NeurIPS 2026</span><a href="credits.html">Media credits</a><a href="#top">Back to top ↑</a></footer>
-</body>
-</html>
+<footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            <a href="credits.html">Media credits</a></p><p>This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  </body>
+  </html>

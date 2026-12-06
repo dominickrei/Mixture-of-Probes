@@ -19,27 +19,6 @@
   <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
     <i class="fas fa-chevron-up"></i>
   </button>
-  <div class="more-works-container">
-    <button class="more-works-btn" onclick="toggleMoreWorks()" title="View More Works from Our Lab">
-      <i class="fas fa-flask"></i>
-      More Works
-      <i class="fas fa-chevron-down dropdown-arrow"></i>
-    </button>
-    <div class="more-works-dropdown" id="moreWorksDropdown">
-      <div class="dropdown-header">
-        <h4>More Works from Our Lab</h4>
-        <button class="close-btn" aria-label="Close related works" onclick="toggleMoreWorks()">
-          <i class="fas fa-times"></i>
-        </button>
-      </div>
-      <div class="works-list">
-        <a href="https://github.com/dominickrei/VisCoP" class="work-item">
-          <div class="work-info"><h5>VisCoP</h5><p>Visual Probing for Video Domain Adaptation of Vision Language Models</p><span class="work-venue">ECCV 2026</span></div>
-          <i class="fas fa-external-link-alt"></i>
-        </a>
-      </div>
-    </div>
-  </div>
   <main id="main-content">
   <section class="hero">
     <div class="hero-body">
@@ -113,57 +92,57 @@
 <h3 class="title is-4">Daily activities</h3>
 <div class="carousel results-carousel" aria-label="Daily activities examples">
 <article class="item" id="example-ego_cut_carrot">
-        <video controls playsinline preload="none" poster="assets/ego_cut_carrot.jpg" aria-label="What is the person cutting on the wooden board? MoP received Egocentric RGB."><source src="assets/ego_cut_carrot.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Egocentric RGB</p><p><strong>What is the person cutting on the wooden board?</strong></p><p class="answer">MoP: The person is cutting a carrot on the wooden board.</p>
-        <a download href="assets/ego_cut_carrot-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/ego_cut_carrot-response.jpg" aria-label="egocentric input. What is the person cutting on the wooden board? MoP: The person is cutting a carrot on the wooden board.">
+          <source src="assets/ego_cut_carrot-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-depth_throw_away">
-        <video controls playsinline preload="none" poster="assets/depth_throw_away.jpg" aria-label="In which direction does the person walk across the room? MoP received Depth."><source src="assets/depth_throw_away.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Depth</p><p><strong>In which direction does the person walk across the room?</strong></p><p class="answer">MoP: The person walks from the left side of the frame to the right.</p>
-        <a download href="assets/depth_throw_away-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/depth_throw_away-response.jpg" aria-label="depth input. In which direction does the person walk across the room? MoP: The person walks from the left side of the frame to the right.">
+          <source src="assets/depth_throw_away-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-exo_cutcucumber">
-        <video controls playsinline preload="none" poster="assets/exo_cutcucumber.jpg" aria-label="What color is the cutting board? MoP received Exocentric RGB."><source src="assets/exo_cutcucumber.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Exocentric RGB</p><p><strong>What color is the cutting board?</strong></p><p class="answer">MoP: The cutting board is green.</p>
-        <a download href="assets/exo_cutcucumber-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/exo_cutcucumber-response.jpg" aria-label="exocentric input. What color is the cutting board? MoP: The cutting board is green.">
+          <source src="assets/exo_cutcucumber-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-depth_wash_hands">
-        <video controls playsinline preload="none" poster="assets/depth_wash_hands.jpg" aria-label="What does the person walk toward? MoP received Depth."><source src="assets/depth_wash_hands.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Depth</p><p><strong>What does the person walk toward?</strong></p><p class="answer">MoP: The person walks toward the sink area.</p>
-        <a download href="assets/depth_wash_hands-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/depth_wash_hands-response.jpg" aria-label="depth input. What does the person walk toward? MoP: The person walks toward the sink area.">
+          <source src="assets/depth_wash_hands-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-exo_pour_water">
-        <video controls playsinline preload="none" poster="assets/exo_pour_water.jpg" aria-label="Where is the sink in relation to the man? MoP received Exocentric RGB."><source src="assets/exo_pour_water.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Exocentric RGB</p><p><strong>Where is the sink in relation to the man?</strong></p><p class="answer">MoP: The sink is on the left side of the man.</p>
-        <a download href="assets/exo_pour_water-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/exo_pour_water-response.jpg" aria-label="exocentric input. Where is the sink in relation to the man? MoP: The sink is on the left side of the man.">
+          <source src="assets/exo_pour_water-response.mp4" type="video/mp4">
+        </video>
       </article>
 </div>
 <h3 class="title is-4">Music understanding</h3>
 <div class="carousel results-carousel" aria-label="Music understanding examples">
 <article class="item" id="example-duet-audio">
-        <video controls playsinline preload="none" poster="assets/duet-audio.jpg" aria-label="How many different instruments are sounding? The display visualizes the sound. MoP received audio only."><source src="assets/duet-audio.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Audio only</p><p><strong>How many different instruments are sounding?</strong></p><p class="answer">MoP: two</p>
-        <a download href="assets/duet-audio-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/duet-audio-response.jpg" aria-label="audio input. How many different instruments are sounding? MoP: two">
+          <source src="assets/duet-audio-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-guitar">
-        <video controls playsinline preload="none" poster="assets/guitar.jpg" aria-label="Which instrument is visible? MoP received silent video."><source src="assets/guitar.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Silent video</p><p><strong>Which instrument is visible?</strong></p><p class="answer">MoP: guitar</p>
-        <a download href="assets/guitar-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/guitar-response.jpg" aria-label="video input. Which instrument is visible? MoP: guitar">
+          <source src="assets/guitar-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-piano">
-        <video controls playsinline preload="none" poster="assets/piano.jpg" aria-label="Which instrument is visible? MoP received silent video."><source src="assets/piano.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Silent video</p><p><strong>Which instrument is visible?</strong></p><p class="answer">MoP: piano</p>
-        <a download href="assets/piano-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/piano-response.jpg" aria-label="video input. Which instrument is visible? MoP: piano">
+          <source src="assets/piano-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-violin-audio">
-        <video controls playsinline preload="none" poster="assets/violin-audio.jpg" aria-label="Which instrument do you hear? The display visualizes the sound. MoP received audio only."><source src="assets/violin-audio.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Audio only</p><p><strong>Which instrument do you hear?</strong></p><p class="answer">MoP: violin</p>
-        <a download href="assets/violin-audio-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/violin-audio-response.jpg" aria-label="audio input. Which instrument do you hear? MoP: violin">
+          <source src="assets/violin-audio-response.mp4" type="video/mp4">
+        </video>
       </article>
 <article class="item" id="example-violin">
-        <video controls playsinline preload="none" poster="assets/violin.jpg" aria-label="How many people are playing instruments in the video? MoP received silent video."><source src="assets/violin.mp4" type="video/mp4"></video>
-        <div class="subtitle has-text-centered"><p>Silent video</p><p><strong>How many people are playing instruments in the video?</strong></p><p class="answer">MoP: one</p>
-        <a download href="assets/violin-response.mp4">Download with response</a></div>
+        <video controls playsinline preload="none" poster="assets/violin-response.jpg" aria-label="video input. How many people are playing instruments in the video? MoP: one">
+          <source src="assets/violin-response.mp4" type="video/mp4">
+        </video>
       </article>
 </div>
 </div></div></section><section class="section hero" id="results">
@@ -201,10 +180,8 @@
         </button>
       </div>
       <pre id="bibtex-code"><code>@inproceedings{reilly2026mixture,
-  title = {Mixture of Probes: Learning with Privileged Modalities
-           in Multimodal LLMs Through Probing},
-  author = {Reilly, Dominick and Wu, Qiyu and Wakaki, Hiromi
-            and Das, Srijan and Mitsufuji, Yuki},
+  title = {Mixture of Probes: Learning with Privileged Modalities in Multimodal LLMs Through Probing},
+  author = {Reilly, Dominick and Wu, Qiyu and Wakaki, Hiromi and Das, Srijan and Mitsufuji, Yuki},
   booktitle = {Advances in Neural Information Processing Systems},
   year = {2026},
   url = {https://arxiv.org/abs/2607.08839}

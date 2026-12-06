@@ -1,25 +1,3 @@
-const moreWorks = document.getElementById('moreWorksDropdown');
-const worksButton = document.querySelector('.more-works-btn');
-worksButton.setAttribute('aria-controls', moreWorks.id);
-worksButton.setAttribute('aria-expanded', 'false');
-
-function toggleMoreWorks() {
-  const open = moreWorks.classList.toggle('show');
-  worksButton.classList.toggle('active', open);
-  worksButton.setAttribute('aria-expanded', String(open));
-  moreWorks.inert = !open;
-}
-moreWorks.inert = true;
-document.addEventListener('click', event => {
-  if (!moreWorks.inert && !event.target.closest('.more-works-container')) toggleMoreWorks();
-});
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && !moreWorks.inert) {
-    toggleMoreWorks();
-    worksButton.focus();
-  }
-});
-
 function scrollToTop() {
   window.scrollTo({top: 0, behavior: 'smooth'});
 }

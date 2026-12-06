@@ -5,26 +5,17 @@
   font-display: swap;
 }
 
-/* The template handles the page layout. Keep mixed-aspect videos stable when switching slides. */
+/* Reserve space for the clip and its embedded response before the video loads. */
 .results-carousel video {
   display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 768 / 610;
   object-fit: contain;
   background: #151515;
 }
 
 #examples .title.is-4 {
   margin-top: 2rem;
-}
-
-.results-carousel .subtitle p + p {
-  margin-top: .35rem;
-}
-
-.results-carousel .subtitle a {
-  display: inline-block;
-  margin-top: .5rem;
 }
 
 .table-container {

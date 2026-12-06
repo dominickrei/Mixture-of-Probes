@@ -13,9 +13,6 @@ filters.hidden = false;
 filters.addEventListener('click', event => {
   if (event.target.dataset.filter) filterGallery(event.target.dataset.filter);
 });
-for (const link of document.querySelectorAll('.still')) {
-  link.addEventListener('click', () => filterGallery('all'));
-}
 document.addEventListener('play', event => {
   if (event.target.tagName === 'VIDEO') {
     for (const player of document.querySelectorAll('video')) {
